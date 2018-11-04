@@ -1,4 +1,4 @@
-                              Kala Infrastruktur Mengancam Bisnis Jakarta Mati Suri
+                            Kala Infrastruktur Mengancam Bisnis Jakarta Mati Suri
 
  
 
