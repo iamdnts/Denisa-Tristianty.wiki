@@ -1,4 +1,5 @@
-                            Kala Infrastruktur Mengancam Bisnis Jakarta Mati Suri
+Di Balik Editan Pekerja Teks Komersial Lapis Dua (Baca: Hasil liputan, tulisan reporter  sebelum masuk ruang editing)  
+Post 1.                      
 
  
 
